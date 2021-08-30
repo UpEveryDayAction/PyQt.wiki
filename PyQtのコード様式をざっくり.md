@@ -93,6 +93,7 @@ if __name__ == '__main__':
 
 初期で立ちあがるベースのウィンドウがこのようにあるとしたら
 ![Main_Window](https://github.com/UpEveryDayAction/PyQt/blob/main/image/20210830111102.jpg)
-newボタンをクリックすると
+<br>
+newボタンをクリックすると<br>
 ![newPersonクラスのウィンドウ](https://github.com/UpEveryDayAction/PyQt/blob/main/image/20210830112658.jpg)
-newPersonクラスのウィンドウが立ち上がる感じ。
+<br>newPersonクラスのウィンドウが立ち上がる感じ。<br>
