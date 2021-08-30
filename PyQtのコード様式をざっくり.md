@@ -91,3 +91,7 @@ if __name__ == '__main__':
     main()
 ```
 
+初期で立ちあがるベースのウィンドウがこのようにあるとしたら
+![Main_Window](https://github.com/UpEveryDayAction/PyQt/blob/main/image/20210830111102.jpg)
+newボタンをクリックすると
+![newPersonクラスのウィンドウが立ち上がる感じ](https://github.com/UpEveryDayAction/PyQt/commit/e205e787b91544455a161b1de9c147433beb3b8a)
