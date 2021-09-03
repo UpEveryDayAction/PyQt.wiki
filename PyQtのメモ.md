@@ -42,13 +42,26 @@ PyQtにはQt DesignerというGUI操作で
 PyQtのGUI画面を作成できるアプリがあります。
 <br>
 <br>
+Qt DesignerはライブラリPySide2に含まれているので<br>
+下記コマンドでインストールします<br>
+pip> pip install PySide2<br>
+anaconda>conda install -c conda-forge pyside2<br>
+<br>
+<br>
+Qt Designerは結構わかりにくい場所にあります。<br>
+私のAnacondaの仮想環境にPySide2をインストールしたところ<br>
+<br>
+anaconda3>envs>pyb36(仮想環境名)>Library>bin<br>
+<br>
+にありました。参考までに。<br>
+<br>
 
-### 親切な使い方を紹介されているサイトが下記
+### 使い方サイト
 
 <br>
 <br>
 
-[親切なサイトはこちら](https://qiita.com/Dreamwalker/items/60b9fbc931381a849525)
+[参考サイト](https://qiita.com/Dreamwalker/items/60b9fbc931381a849525)
 
 <br>
 <br>
